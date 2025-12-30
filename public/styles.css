@@ -1,0 +1,14 @@
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;line-height:1.5}
+.container{max-width:800px;margin:40px auto;padding:0 16px}
+.card{background:Canvas;padding:16px;border:1px solid CanvasText;border-color:color-mix(in oklab, CanvasText 15%, transparent);border-radius:10px;margin-bottom:16px}
+h1{margin:0 0 12px 0;font-size:22px}
+h2{margin:0 0 8px 0;font-size:18px}
+label{display:block;margin:8px 0 4px 0}
+input[type=text],select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid color-mix(in oklab, CanvasText 15%, transparent);background:Canvas;color:CanvasText}
+textarea{font-family:ui-monospace,Consolas,monospace}
+button{margin-top:12px;padding:10px 16px;border-radius:8px;border:1px solid color-mix(in oklab, CanvasText 15%, transparent);background:color-mix(in oklab, Canvas 90%, CanvasText);cursor:pointer}
+.meta{opacity:.7;margin-bottom:8px}
+.content{white-space:pre-wrap;word-wrap:break-word;background:color-mix(in oklab, Canvas 92%, CanvasText);padding:12px;border-radius:8px;border:1px solid color-mix(in oklab, CanvasText 15%, transparent)}
+.back{display:inline-block;margin-bottom:16px;text-decoration:none}

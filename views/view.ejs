@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= paste.title || paste.id %> • Pastebin‑Lite</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <a class="back" href="/">New Paste</a>
+    <div class="card">
+      <h1><%= paste.title || 'Untitled' %></h1>
+      <div class="meta">
+        <span>ID: <code><%= paste.id %></code></span>
+      </div>
+      <pre class="content"><%= paste.content %></pre>
+    </div>
+    <div class="card">
+      <h2>Share</h2>
+      <input type="text" readonly value="<%= BASE_URL %>/p/<%= paste.id %>">
+    </div>
+  </div>
+</body>
+</html>

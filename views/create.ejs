@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pastebin‑Lite</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Pastebin‑Lite</h1>
+    <form method="post" action="/paste" class="card">
+      <label>Title</label>
+      <input type="text" name="title" placeholder="Optional">
+      <label>Content</label>
+      <textarea name="content" rows="12" placeholder="Enter text"></textarea>
+      <label>Expire After</label>
+      <select name="expireSeconds">
+        <option value="0">Never</option>
+        <option value="600">10 minutes</option>
+        <option value="3600">1 hour</option>
+        <option value="86400">1 day</option>
+      </select>
+      <button type="submit">Create Paste</button>
+    </form>
+    <div class="card">
+      <h2>API</h2>
+      <pre>{
+  "content": "text...",
+  "title": "optional",
+  "expireSeconds": 600
+}
+POST <%= BASE_URL %>/api/pastes</pre>
+    </div>
+  </div>
+</body>
+</html>
